@@ -55,6 +55,7 @@ configure_file (${CMAKE_SOURCE_DIR}/cmake.h.in
 
 add_subdirectory (src)
 add_subdirectory (src/commands)
+add_subdirectory (completion)
 add_subdirectory (doc)
 add_subdirectory (ext)
 if (EXISTS ${CMAKE_SOURCE_DIR}/test)
